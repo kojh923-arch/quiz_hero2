@@ -878,21 +878,21 @@ function monSprite(id){ const m=MONS[id]; const rows=m.crown?withCrown(SPR[m.spr
 
 const SUBJ=['1단원 혼합물','1단원 분리','2단원 날씨','2단원 바람','3단원 온도','3단원 열','4단원 자원','4단원 에너지'];
 const REGIONS=[
-  {name:'섞임 마을',short:'섞임 마을',subs:[0],theme:'meadow',mons:['gslime','bslime','rshroom'],boss:'kingslime',icon:'gslime',pos:[17,50],posP:[62,77],
+  {name:'[1단원] 섞임 마을',short:'[1단원] 섞임 마을',subs:[0],theme:'meadow',mons:['gslime','bslime','rshroom'],boss:'kingslime',icon:'gslime',pos:[17,50],posP:[62,80],
    desc:'여러 곡식이 뒤섞인 초원! 혼합물이 무엇인지, 어떻게 분리해 이용하는지 알아보자. 첫 번째 크리스탈 조각이 이곳에 있다.',topics:'혼합물, 분리해 이용하기, 알갱이 크기·물과 기름 분리'},
-  {name:'거름 마을',short:'거름 마을',subs:[1],theme:'forest',mons:['bat','goblin','bshroom'],boss:'gobking',icon:'bat',pos:[27,76],posP:[30,68],
+  {name:'[1단원] 거름 마을',short:'[1단원] 거름 마을',subs:[1],theme:'forest',mons:['bat','goblin','bshroom'],boss:'gobking',icon:'bat',pos:[27,76],posP:[30,72.5],
    desc:'소금은 녹고 모래는 안 녹는다? 용해·거름·증발로 혼합물을 분리하는 숲속 마을이다.',topics:'소금과 모래 분리, 거름 장치, 증발, 혼합물 분리 장치'},
-  {name:'이슬 마을',short:'이슬 마을',subs:[2],theme:'beach',mons:['sgob','wghost','mshroom'],boss:'seadrag',icon:'sgob',pos:[37,50],posP:[66,59],
+  {name:'[2단원] 이슬 마을',short:'[2단원] 이슬 마을',subs:[2],theme:'beach',mons:['sgob','wghost','mshroom'],boss:'seadrag',icon:'sgob',pos:[37,50],posP:[66,65],
    desc:'아침이면 이슬이 맺히고 안개가 피어오르는 바닷가. 날씨를 나타내는 기상 요소와 구름의 비밀을 풀어 보자!',topics:'기상 요소, 날씨와 생활, 이슬·안개·구름'},
-  {name:'바람 마을',short:'바람 마을',subs:[3],theme:'snow',mons:['snbat','icegolem','snslime'],boss:'frost',icon:'icegolem',pos:[47,76],posP:[30,50],
+  {name:'[2단원] 바람 마을',short:'[2단원] 바람 마을',subs:[3],theme:'snow',mons:['snbat','icegolem','snslime'],boss:'frost',icon:'icegolem',pos:[47,76],posP:[30,57.5],
    desc:'공기에도 무게가 있다! 고기압에서 저기압으로 부는 바람이 몰아치는 설원이다.',topics:'공기의 무게, 기압, 바람이 부는 까닭, 고기압·저기압'},
-  {name:'온도 마을',short:'온도 마을',subs:[4],theme:'castle',mons:['skel','ghost','rgob'],boss:'skelking',icon:'skel',pos:[57,50],posP:[66,41],
+  {name:'[3단원] 온도 마을',short:'[3단원] 온도 마을',subs:[4],theme:'castle',mons:['skel','ghost','rgob'],boss:'skelking',icon:'skel',pos:[57,50],posP:[66,50],
    desc:'따뜻하고 차가운 정도를 정확히 재는 온도계의 성. 열이 어떻게 이동하는지도 알아보자.',topics:'온도, 온도계, 열의 이동'},
-  {name:'열이동 마을',short:'열이동 마을',subs:[5],theme:'cave',mons:['golem','cbat','cslime'],boss:'cgolem',icon:'golem',pos:[67,76],posP:[30,32],
+  {name:'[3단원] 열이동 마을',short:'[3단원] 열이동 마을',subs:[5],theme:'cave',mons:['golem','cbat','cslime'],boss:'cgolem',icon:'golem',pos:[67,76],posP:[30,42.5],
    desc:'전도·대류·복사! 열이 이동하는 세 가지 방법과 열을 막는 단열의 비밀이 숨은 신비로운 동굴이다.',topics:'전도, 대류, 복사, 단열'},
-  {name:'자원 마을',short:'자원 마을',subs:[6],theme:'forest',mons:['rbat','ggob','lshroom'],boss:'orekong',icon:'ggob',pos:[78,50],posP:[66,23],
+  {name:'[4단원] 자원 마을',short:'[4단원] 자원 마을',subs:[6],theme:'forest',mons:['rbat','ggob','lshroom'],boss:'orekong',icon:'ggob',pos:[78,50],posP:[66,35],
    desc:'땅속의 광물, 숲의 나무, 맑은 물... 우리가 쓰는 자원과 끝없이 쓸 수 있는 재생에너지를 만나는 마을이다.',topics:'자원의 종류, 계속 이용할 수 없는 자원, 재생에너지'},
-  {name:'에너지 마을',short:'에너지 마을',subs:[7],theme:'tower',mons:['sghost','baby','fgolem'],boss:'demon',icon:'baby',pos:[90,34],posP:[50,12],
+  {name:'[4단원] 에너지 마을',short:'[4단원] 에너지 마을',subs:[7],theme:'tower',mons:['sghost','baby','fgolem'],boss:'demon',icon:'baby',pos:[90,34],posP:[38,27.5],
    desc:'낭비 마왕의 탑! 자원과 에너지를 효율적으로 이용하는 방법을 모두 알아야 마지막 크리스탈 조각을 되찾을 수 있다.',topics:'자원·에너지의 효율적 이용, 에너지 소비 효율 등급'},
 ];
 const VILLAGE={pos:[8,72],posP:[24,86]};
