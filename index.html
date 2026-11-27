@@ -1011,7 +1011,7 @@ function initTitle(){
   $('#t-cont').onclick=()=>{ ac(); sfx.select(); S=Object.assign(newState(),load()); S.name='용사'; if(S.cfg) delete S.cfg.pin; goMap(); };
 }
 async function intro(){
-  const lines=[`옛날 옛적, 세상의 모든 과학 비밀을 지켜 주는 신비한 '과학 크리스탈'이 있었다.`,`그러던 어느 날, 낭비 마왕이 크리스탈을 여덟 조각으로 깨뜨려 마을마다 흩어 버렸다!`,`조각을 지키던 과학 몬스터들이 마을마다 나타나고 있다...`,`"${S.name}! 과학 문제를 풀어 몬스터를 물리치고 크리스탈 조각을 되찾아 주게!"`];
+  const lines=[`평화로운 과학 왕국에는 세상의 원리를 밝혀 주는 '과학 크리스탈'이 있었다.`,`그런데 자원과 에너지를 마구 낭비하는 낭비 마왕이 나타나, 크리스탈을 여덟 조각으로 깨뜨려 버렸다!`,`조각은 섞임·거름·이슬·바람·온도·열이동·자원·에너지, 여덟 마을로 흩어졌고, 조각을 차지한 몬스터들이 마을을 어지럽히고 있다...`,`"${S.name}여, 과학 문제를 풀어 몬스터를 물리치고 크리스탈 조각을 모두 되찾아 주게!"`];
   await modal('<h3>📜 프롤로그</h3><div class="story"><p></p><p></p><p></p><p></p></div>',[],async(box,close)=>{
     const ps=box.querySelectorAll('.story p'); for(let i=0;i<lines.length;i++){ await typeInto(ps[i],lines[i],32); await sleep(250); }
     const b=document.createElement('div'); b.className='mbtns'; b.innerHTML='<button class="btn gold">모험을 떠난다! ▶</button>'; box.appendChild(b); b.querySelector('button').onclick=()=>{ sfx.select(); close(1); }; });
