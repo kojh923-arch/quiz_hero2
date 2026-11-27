@@ -646,8 +646,8 @@ function playBGM(name){
     }
   },40);
 }
-$('#snd').onclick=()=>{ SND.on=!SND.on; $('#snd').textContent=SND.on?'🔊':'🔇'; ac(); try{localStorage.setItem('qhl_snd',SND.on?'1':'0')}catch(e){} };
-try{ if(localStorage.getItem('qhl_snd')==='0'){SND.on=false;$('#snd').textContent='🔇'} }catch(e){}
+$('#snd').onclick=()=>{ SND.on=!SND.on; $('#snd').textContent=SND.on?'🔊':'🔇'; ac(); try{localStorage.setItem('qhs_snd',SND.on?'1':'0')}catch(e){} };
+try{ if(localStorage.getItem('qhs_snd')==='0'){SND.on=false;$('#snd').textContent='🔇'} }catch(e){}
 
 // ================= PIXEL SPRITES =================
 const SPR={
